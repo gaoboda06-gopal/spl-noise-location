@@ -1,0 +1,8 @@
+quantity,51.2 kHz,50 kHz
+speed range of the 333 recordings (Hz),12.08-61.99,11.79-60.53
+decimated rate (Hz),5120,5000.0
+bin spacing (Hz),5.0,4.8828125
+"SHIFT-P centre, bin 177 (Hz)",885.0,864.2578125
+"SHIFT-F centre, bin 192 (Hz)",960.0,937.5
+stride-8 folding spacing (Hz),320.0,312.5
+"high-pass cutoff, 4th-order Butterworth (Hz)",5.12,5.0

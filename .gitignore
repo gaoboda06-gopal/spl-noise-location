@@ -1,0 +1,16 @@
+﻿# never commit
+*.pth
+*.pt
+*.npy
+mamba_env/
+__pycache__/
+.ipynb_checkpoints/
+raw_data/
+*.zip
+
+data/raw/
+data/predictions/
+data/checkpoints/
+*.tif
+
+tools/
