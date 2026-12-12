@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Code and results for: Frequency-Location Dependence of Long-Kernel Robustness in Machinery Fault Classification"
+authors:
+  - family-names: "Gong"
+    given-names: "Cihun-Siyong"
+    affiliation: "Department of Electrical Engineering, National Central University, Taiwan"
+  - family-names: "Mondal"
+    given-names: "Gopal"
+    affiliation: "Department of Electrical Engineering, National Central University, Taiwan"
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/gaoboda06-gopal/spl-noise-location"
+keywords:
+  - fault diagnosis
+  - noise robustness
+  - convolutional kernels
+  - state-space models
+  - MAFAULDA
