@@ -84,7 +84,7 @@ Unzip it into `data/checkpoints/` before running notebook 28, Cell V2.
 ## Citation
 
 If you use this code, please cite the paper (citation will be added after publication) and the
-archived software release (Zenodo DOI will be added here).
+archived software release: https://doi.org/10.5281/zenodo.25130470 (all versions; v1.0.2: https://doi.org/10.5281/zenodo.25190035).
 
 ## License
 
