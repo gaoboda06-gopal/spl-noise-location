@@ -36,7 +36,7 @@ Run in this order:
 | 6 | `26 a10rev2 checks.ipynb` | Fixed band-pass baseline (FIR + K16), paired bootstrap (M0/M1/M2), Holm correction, validation checks, Fig. 1, Fig. 2 and Table II, ten-noise-draw replication (Cells S5a-1, S5a-2) | `a10r2/`, `data/figures/` |
 | 7 | `25_SPL_Figures.ipynb` | Earlier figure set from a previous draft (not used in the final paper) | `data/spl_figures/` |
 | 8 | `27_SamplingRate_Audit.ipynb` | Sampling-rate audit (tachometer vs file-name speed, mains line) | `a10r2_sr/` |
-| 9 | `28_Revision_Analyses.ipynb` | Control-pair contrasts, rotational-speed tertiles, consolidated statistical table, mains eligibility, common-speed-range sensitivity (Cell S5b) | `a10r2_rev/` (incl. `T1_statistical_verification_table.csv`) |
+| 9 | `28_Revision_Analyses.ipynb` | Control-pair contrasts, rotational-speed tertiles, consolidated statistical table, mains eligibility, common-speed-range sensitivity (Cell S5b), results table from unrounded predictions (Cell R1), stem-prediction check (Cell V2), perturbation audit (Cell V4) | `a10r2_rev/` (incl. `T1_statistical_verification_table.csv`) |
 
 `data/recording_predictions.csv` holds every recording-level prediction
 (model, fold, seed, condition, recording, true label, prediction) used for all contrasts.
@@ -71,7 +71,8 @@ The SSM layer is implemented in pure PyTorch (no `mamba_ssm` dependency).
 ## Trained checkpoints
 
 Model checkpoints (`.pth`) are not stored in the git history. They are attached to the
-GitHub release `v1.0` as a zip file.
+latest GitHub release as `spl_checkpoints_v1.zip` (54 files: the six Letter models x 3 folds x 3 seeds).
+Unzip it into `data/checkpoints/` before running notebook 28, Cell V2.
 
 ## Reproducibility notes
 
